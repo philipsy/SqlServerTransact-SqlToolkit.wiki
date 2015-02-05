@@ -1,13 +1,8 @@
-How useful this library is to you will depend on how you like writing your Transact-Sql. I'm a fast typist so it's much better for me to have my coding tools in the SSMS text interface. I 
+How useful this library is to you will depend on how you like writing your Transact-Sql. I'm a fast typist so it's much better for me to have my coding tools in the SSMS text interface. I don't want to change windows or take my hand off the keyboard to click the mouse. 
 
-don't want to change windows or click the mouse. 
+I prefer utilities that are "fit and forget", in the sense that they don't require maintenance. These procedures live in the database, so you don't have to set them up for individual users. I put them in a schema called "Dev" so that they don't distract attention from application code.
 
-I prefer utilities that are "fit and forget", in the sense that they don't require maintenance. These procedures live in the database, so you don't have to set them up for individual 
-
-users. I put them in a schema called "Dev" so that they don't distract attention from application code.
-
-I've been working with this library for probably ten to twelve years and don't change it much these days as it does what I want. Here are a few of the most-frequently used items
-(incidentally, the parameters of these procedures are often defined as "sysname". The practical benefit is that you don't then have to wrap your value in single quotes):
+I've been working with this library for probably ten to twelve years and don't change it much these days as it does what I want. Here are a few of the items I use most frequently (incidentally, the parameters of these procedures are often defined as "sysname". The practical benefit is that you don't then have to wrap your value in single quotes):
 
 c	(in repository)	: prints column-separated list of columns in a table for use in sql
 ct	(in repository)	: as above with column definition, use to define new table based on an existing one
